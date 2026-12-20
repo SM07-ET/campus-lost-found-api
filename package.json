@@ -1,0 +1,18 @@
+{
+  "name": "campus-lost-found-api",
+  "version": "1.0.0",
+  "description": "Campus Lost & Found REST API - Week 4 assignment",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["express", "rest-api", "lost-and-found"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  }
+}
